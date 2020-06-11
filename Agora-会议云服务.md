@@ -59,9 +59,9 @@ POST /conf/v1/apps/{appId}/room/entry
 | `roomUuid`  | 你的会议系统中的唯一房间标识。传入相同 `roomUuid` 的用户会分配到同一个房间。 |
 | `userName`  | 用户名，用于房间内显示。                                     |
 | `userUuid`  | 你的用户系统中的唯一用户标识。使用相同 `userUuid` 会被认为是同一个用户。 |
-| password    | 会议室密码，为选填。                                         |
-| enableVideo | 是否打开摄像头，默认 0，表示打开。                           |
-| enableAudio | 是否打开麦克风，默认 0，表示打开。                           |
+| `password`    | 会议室密码，为选填。                                         |
+| `enableVideo` | 是否打开摄像头，默认 0，表示打开。                           |
+| `enableAudio` | 是否打开麦克风，默认 0，表示打开。                           |
 
 
 
@@ -76,7 +76,7 @@ POST /conf/v1/apps/{appId}/room/entry
 
 客户端可以通过这些信息初始化房间。
 
-GET /conf/v1/apps/{appId}/room/{roomId}
+GET `/conf/v1/apps/{appId}/room/{roomId}`
 
 关注以下参数：
 
@@ -103,7 +103,7 @@ GET /conf/v1/apps/{appId}/room/{roomId}
 
 #### change room info
 
-POST /conf/v1/apps/{appId}/room/{roomId}
+POST `/conf/v1/apps/{appId}/room/{roomId}`
 
 需要传入 `appId`、`roomId` 和 `token`。
 
