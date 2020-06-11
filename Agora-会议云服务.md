@@ -54,7 +54,7 @@ POST /conf/v1/apps/{appId}/room/entry
 
 | 入参        | 说明                                                         |
 | :---------- | :----------------------------------------------------------- |
-| `appId`     | Agora 为 App 开发者签发的 [App ID](https://docs.agora.io/cn/Agora Platform/terms?platform=All Platforms#appid)。 |
+| `appId`     | Agora 为 App 开发者签发的 [App ID](https://docs.agora.io/cn/Agora%20Platform/terms?platform=All%20Platforms#appid)。 |
 | `roomName`  | 房间名，用于房间内显示。                                     |
 | `roomUuid`  | 你的会议系统中的唯一房间标识。传入相同 `roomUuid` 的用户会分配到同一个房间。 |
 | `userName`  | 用户名，用于房间内显示。                                     |
@@ -82,7 +82,7 @@ GET /conf/v1/apps/{appId}/room/{roomId}
 
 | 入参     | 说明                                                         |
 | :------- | :----------------------------------------------------------- |
-| `appId`  | Agora 为 App 开发者签发的 [App ID](https://docs.agora.io/cn/Agora Platform/terms?platform=All Platforms#appid)。 |
+| `appId`  | Agora 为 App 开发者签发的 [App ID](https://docs.agora.io/cn/Agora%20Platform/terms?platform=All%20Platforms#appid)。 |
 | `roomId` | 房间 ID，房间的唯一标识，由 `entry room` 方法返回。          |
 | `token`  | 用户 Token，用户在该房间内的身份凭证，由 `entry room` 方法 response 中的 `userToken` 返回。 |
 
