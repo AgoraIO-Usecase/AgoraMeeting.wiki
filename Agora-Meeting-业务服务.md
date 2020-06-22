@@ -1,4 +1,4 @@
-> *Read this article in another language: [English](https://github.com/AgoraIO-Usecase/AgoraMeeting/wiki/Agora-Cloud-Service)*
+> *Read this article in another language: [English](https://github.com/AgoraIO-Usecase/AgoraMeeting/wiki/Agora-Meeting-Business-Service)*
 
 ## 概览
 
