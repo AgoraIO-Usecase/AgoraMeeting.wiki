@@ -2,7 +2,7 @@
 
 ## 概览
 
-声网为后端开发能力不够的开发者提供 Agora 会议云服务，实现会议、主持人和与会人的状态管理，具体功能如下：
+声网为后端开发能力不够的开发者提供 Agora Meeting 业务服务，实现会议、主持人和与会人的状态管理，具体功能如下：
 
 - 创建会议室
 - 生成及更新 RTC、RTM 白板 Token
@@ -16,11 +16,11 @@
 - 即时聊天
 - 关闭会议室
 
-你可直接使用 Agora 会议云服务，并配合 Agora RTC SDK、Agora RTM SDK 和第三方 Netless 白板 SDK，快速搭建在线互动会议场景。
+你可直接使用 Agora Meeting 业务服务，并配合 Agora RTC SDK、Agora RTM SDK 和第三方 Netless 白板 SDK，快速搭建在线互动会议场景。
 
 ## 前提准备
 
-在接入 Agora 会议云服务之前，你需要在第三方白板 [Netless 控制台](https://console.herewhite.com/en/register/)创建账号，获取白板 Token，然后参考以下方式在你的客户端代码中部署一个生成白板 Token 的服务。
+在接入 Agora Meeting 业务服务之前，你需要在第三方白板 [Netless 控制台](https://console.herewhite.com/en/register/)创建账号，获取白板 Token，然后参考以下方式在你的客户端代码中部署一个生成白板 Token 的服务。
 
 **Request** GET `{{tokenServiceUrl}}?channelName={channelName}`
 
@@ -44,7 +44,7 @@ Content-Type: application/json;charset=UTF-8
 }
 ```
 
-## 快速上手 Agora 会议云服务
+## 快速上手 Agora Meeting 业务服务
 
 ### 进入房间
 
@@ -54,13 +54,13 @@ POST /conf/v1/apps/{appId}/room/entry
 
 关注以下参数：
 
-| 入参        | 说明                                                         |
-| :---------- | :----------------------------------------------------------- |
-| `appId`     | Agora 为 App 开发者签发的 [App ID](https://docs.agora.io/cn/Agora%20Platform/terms?platform=All%20Platforms#appid)。 |
-| `roomName`  | 房间名，用于房间内显示。                                     |
-| `roomUuid`  | 你的会议系统中的唯一房间标识。传入相同 `roomUuid` 的用户会分配到同一个房间。 |
-| `userName`  | 用户名，用于房间内显示。                                     |
-| `userUuid`  | 你的用户系统中的唯一用户标识。使用相同 `userUuid` 会被认为是同一个用户。 |
+| 入参          | 说明                                                         |
+| :------------ | :----------------------------------------------------------- |
+| `appId`       | Agora 为 App 开发者签发的 [App ID](https://docs.agora.io/cn/Agora%20Platform/terms?platform=All%20Platforms#appid)。 |
+| `roomName`    | 房间名，用于房间内显示。                                     |
+| `roomUuid`    | 你的会议系统中的唯一房间标识。传入相同 `roomUuid` 的用户会分配到同一个房间。 |
+| `userName`    | 用户名，用于房间内显示。                                     |
+| `userUuid`    | 你的用户系统中的唯一用户标识。使用相同 `userUuid` 会被认为是同一个用户。 |
 | `password`    | 会议室密码，为选填。                                         |
 | `enableVideo` | 是否打开摄像头，默认 0，表示打开。                           |
 | `enableAudio` | 是否打开麦克风，默认 0，表示打开。                           |
