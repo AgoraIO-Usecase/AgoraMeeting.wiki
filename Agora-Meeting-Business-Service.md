@@ -22,7 +22,7 @@ You can use Agora Meeting Business Service, together with the Agora RTC SDK, the
 
 Before using Agora Meeting Business Service, you need to create an account in [Netless Console](https://console.herewhite.com/en/register/), get a whiteboard token and refer to the following steps to generate a whiteboard token on the client side.
 
-**Method:** GET `{{tokenServiceUrl}}?channelName={channelName}`
+Method: GET `{{tokenServiceUrl}}?channelName={channelName}`
 
 | Request parameter | Type   | Description              |
 | :---------------- | :----- | :----------------------- |
@@ -72,7 +72,7 @@ Use the following parameters as required:
 
 ### Initialize a room
 
-Call `get room info` to get room information (room name, room type, whiteboard ID, whiteboard token, the status of the meeting, plus the number of users and co-hosts in the room), and user information (user name, user role, RTC token, RTM Token, and whether the user can send text messages, audio or video).
+Call `get room info` to get room information (room name, room type, whiteboard ID, whiteboard token, the status of the meeting, plus the number of users and co-hosts in the room), and user information (user name, user role, RTC token, RTM token, and whether the user can send text messages, audio or video).
 
 You can initialize a room on the client side by using the previously-mentioned information.
 
