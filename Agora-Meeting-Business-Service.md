@@ -7,7 +7,7 @@ Agora Meeting Business Service allows developers that are not familiar with back
 - Create a conference room.
 - Generate and update Agora RTC SDK, Agora RTM SDK and whiteboard tokens.
 - Manage the list of host and participants.
-- Enable/disable the host and participants' audio and video.
+- Enable/Disable the host and participants' audio and video.
 - Control meeting status, including whether to mute all.
 - Share the screen.
 - Draw on the whiteboard.
