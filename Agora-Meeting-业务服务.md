@@ -20,29 +20,33 @@
 
 ## 前提准备
 
-在接入 Agora Meeting 业务服务之前，你需要在第三方白板 [Netless 控制台](https://console.herewhite.com/en/register/)创建账号，获取白板 Token，然后参考以下方式在你的客户端代码中部署一个生成白板 Token 的服务。
+在编译及运行 Agora e-Education 示例项目之前，你需要完成以下准备工作。
 
-**Request** GET `{{tokenServiceUrl}}?channelName={channelName}`
+### 获取声网 App ID
+通过以下步骤获取声网 App ID：
+  1. 在声网[控制台](https://sso.agora.io/v2/signup)创建一个账号。
+  2. 登录声网控制台，创建一个项目，鉴权方式选择 **“App ID + App 证书 + Token”**。注意，请确保该项目启用了 [App 证书](https://docs.agora.io/cn/Agora%20Platform/token?platform=All%20Platforms#appcertificate)。
+  3. 前往**项目管理**页面，获取该项目的 App ID。
 
-| 入参          | 类型   | 说明   |
-| :------------ | :----- | :----- |
-| `channelName` | String | 频道名 |
+### 进行 HTTP 基本认证
 
-**Response**
+在使用 RESTful API 时，你需要使用声网提供的 Customer ID 和 Customer Certificate 通过 Base64 算法编码生成一个 Authorization 字段，填入 HTTP 请求头部，进行 HTTP 基本认证。详见[具体步骤](https://docs.agora.io/cn/faq/restful_authentication)。
 
-```
-Content-Type: application/json;charset=UTF-8
-{
-   "msg": "Success",
-   "code": 0,
-   "data": {
+### 获取第三方白板 sdkToken 并注册到Agora云服务
+通过以下步骤获取第三方白板 `sdkToken`：
+1. 在 [Netless 控制台](https://console.herewhite.com/en/register/)创建一个账号。
+2. 登录 Netless 控制台，前往**密钥管理**页面，获取 `sdkToken`。
 
-       "boardId": "",
-       "boardToken": ""
+你需要将白板的 `sdkToken` 注册到Agora云服务器中。
+1. 打开[Agora控制台](https://Console.Agora.io/)
+2. 编辑**项目管理**，移动功能模块，找到白板token，点击“更新token”进行注册。
 
-   }
-}
-```
+## 整体架构
+![](https://agora-adc-artifacts.oss-cn-beijing.aliyuncs.com/github/images/image2020-9-7_11-46-37.png)
+ 1. 一个Meeting客户端包括业务状态管理Biz Manager、实时音视频RTC SDK、实时消息RTM SDK。
+ 2. Biz Manager 用于通过上行Restful Api与服务端Meeting Service交互，操作房间、人/流、白板、屏幕共享等会控状态，管理本地数据与服务器数据的同步。
+ 3. RTC SDK根据Biz Manager中获得的人员和屏幕的流信息，控制订阅和发布指定媒体流。
+ 4. RTM SDK用于接收Meeting业务服务发来的同步数据，并将房间状态变更交予Biz Manager处理。
 
 ## 快速上手 Agora Meeting 业务服务
 
