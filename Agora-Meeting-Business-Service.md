@@ -18,31 +18,6 @@ Agora Meeting Business Service allows developers that are not familiar with back
 
 You can use Agora Meeting Business Service, together with the Agora RTC SDK, the Agora RTM SDK, and the third-party Netless Whiteboard SDK to quickly implement online interactive meeting scenarios.
 
-## Prerequisites
-
-Before using Agora Meeting Business Service, you need to create an account in [Netless Console](https://console.herewhite.com/en/register/), get a whiteboard token and refer to the following steps to generate a whiteboard token on the client side.
-
-Method: GET `{{tokenServiceUrl}}?channelName={channelName}`
-
-| Request parameter | Type   | Description              |
-| :---------------- | :----- | :----------------------- |
-| `channelName`     | String | The name of the channel. |
-
-**Response** 
-
-```json
-Content-Type: application/json;charset=UTF-8
-{
-   "msg": "Success",
-   "code": 0,
-   "data": {
-
-       "boardId": "",
-       "boardToken": ""
-
-   }
-}
-```
 
 ## Get started
 
