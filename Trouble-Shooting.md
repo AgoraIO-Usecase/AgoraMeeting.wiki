@@ -2,7 +2,7 @@
 
 ## Security
 
-1. In this sample project, we use [Basic HTTP Authentication](https://docs.agora.io/en/Real-time-Messaging/rtm_get_event?platform=RESTful#basicauth), which will generate the `Authorization` parameter. If you need a more secure way, you can use [Token Authentication](https://docs.agora.io/en/Real-time-Messaging/rtm_get_event?platform=RESTful#tokenauth) and pass in a `uid` to dynamically generate a token. For more information about how to generate an RTM Token, see [Token Security](https://docs.agora.io/en/Real-time-Messaging/rtm_token?platform=All%20Platforms).
+1. In this sample project, we use [Basic HTTP Authentication](https://docs.agora.io/en/faq/restful_authentication), which will generate the `Authorization` parameter. If you need a more secure way, you can use [Token Authentication](https://docs.agora.io/en/Real-time-Messaging/rtm_get_event?platform=All%20Platforms#a-nametokenauthatoken-authentication) and pass in a `uid` to dynamically generate a token. For more information about how to generate an RTM Token, see [Token Security](https://docs.agora.io/en/Real-time-Messaging/rtm_token?platform=All%20Platforms).
 2. If you are worried about the security of the whiteboard sdkToken, you can deploy your own Token generation service.
 You should store the `sdkToken` on your server, and see the following documents to deploy a service for generating the token of a whiteboard room. 
 
