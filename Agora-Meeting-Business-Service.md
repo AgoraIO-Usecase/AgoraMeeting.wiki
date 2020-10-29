@@ -2,7 +2,7 @@
 
 ## Overview
 
-Agora Meeting Business Service allows developers that are not familiar with back-end development to easily manage the status of a video meeting, plus the status of its host and the participants. Agora Meeting Business Service provides the following functions:
+Agora Meeting Business Service manages the status of a video meeting, plus the status of its host and the participants. Agora Meeting Business Service provides the following functions:
 
 - Create a conference room.
 - Generate and update Agora RTC SDK, Agora RTM SDK and whiteboard tokens.
